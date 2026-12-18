@@ -1,7 +1,6 @@
 {
   "$schema": "https://json.swell.store/setting.json",
   "label": "Shippo",
-  "description": "Live Shippo rates at checkout, orders sent to Shippo, and labels and tracking back to Swell. Get an API token in Shippo → Settings → Advanced → API.",
   "actions": [
     {
       "id": "test_connection",
@@ -31,13 +30,12 @@
       "label": "Enabled",
       "type": "boolean",
       "ui": "toggle",
-      "default": true,
-      "description": "Turns off rates, order sending, label checks and webhooks without uninstalling the app"
+      "default": true
     },
     {
       "type": "field_group",
       "label": "Ship-from address",
-      "description": "Where your parcels ship from. Used for rates and sent with each order. Street, city, postal code and country are required for rates.",
+      "description": "Street, city, postal code and country are required for rates.",
       "fields": [
         {
           "type": "field_row",
@@ -98,8 +96,7 @@
               "label": "Country code",
               "type": "short_text",
               "admin_span": 2,
-              "placeholder": "US",
-              "description": "2-letter ISO code"
+              "placeholder": "US"
             }
           ]
         },
@@ -138,14 +135,14 @@
           "id": "carrier_accounts",
           "label": "Carrier accounts",
           "type": "short_text",
-          "description": "Optional. Comma-separated Shippo carrier account object IDs to quote. Leave empty to quote all active carrier accounts."
+          "description": "Comma-separated Shippo carrier account IDs. Leave empty for all active carrier accounts"
         },
         {
           "id": "service_levels",
           "label": "Service levels",
           "type": "short_text",
           "placeholder": "usps_priority, usps_ground_advantage, ups_ground",
-          "description": "Optional. Comma-separated Shippo service level tokens to offer. Leave empty to offer every service."
+          "description": "Shippo service level tokens. Leave empty to offer every service"
         },
         {
           "type": "field_row",
@@ -156,8 +153,7 @@
               "type": "number",
               "default": 0,
               "min": 0,
-              "admin_span": 2,
-              "description": "Added to each rate"
+              "admin_span": 2
             },
             {
               "id": "handling_fee",
@@ -166,7 +162,7 @@
               "default": 0,
               "min": 0,
               "admin_span": 2,
-              "description": "Flat amount added to each rate, in the checkout currency"
+              "description": "Added to each rate, in the checkout currency"
             }
           ]
         },
@@ -304,14 +300,14 @@
           "type": "boolean",
           "ui": "toggle",
           "default": true,
-          "description": "Fulfills the order in Swell with the carrier and tracking number. Labels are checked every 30 minutes, or right away with the webhook."
+          "description": "Labels are checked every 30 minutes, or right away with the webhook."
         }
       ]
     },
     {
       "type": "field_group",
       "label": "Webhook",
-      "description": "Optional. Gives you instant fulfillment, tracking status and refunded labels.",
+      "description": "For instant fulfillment, tracking status and refunded labels",
       "fields": [
         {
           "id": "webhook_url",
