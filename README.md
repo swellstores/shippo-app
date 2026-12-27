@@ -168,7 +168,7 @@ swell logs --type function -s Shippo
 - **Schema validation:** in Swell CLI 2.9.19, `swell schema <type> <file>` fails on every file with `no schema with key or ref "https://json-schema.org/draft/2020-12/schema"`, and the function validator doesn't know `action: true` yet. The manifests were checked against the CLI's own bundled schemas (`swell schema <type> --format=json-schema-bundle`) with Ajv's 2020-12 validator, and the platform validates everything again on `swell app push`.
 - **Webhook URL:** the webhook only responds after `swell app push`; under `swell app dev` it isn't reachable publicly. Without a public key in the URL, the store host answers 404 (`Function app.shippo.shippo-webhook not found`).
 
-Listing assets: `assets/icon.png` is the Shippo hippo mark (512×512, Shippo ink `#0e242d` on white), taken from the vector logo on goshippo.com. `images` in `swell.json` points at four 3200×1800 App Store images in `assets/screenshots/`: `1-settings.png` (API token and ship-from address), `2-shipping.png` (turning on Shippo in Settings → Shipping), `3-orders.png` (the Shippo status column in the order list) and `4-order.png` (the Shippo tab of a labeled order).
+Listing assets: `assets/icon.png` is the Shippo hippo mark (512×512, Shippo ink `#0e242d` on white), taken from the vector logo on goshippo.com. `images` in `swell.json` points at four 3200×1800 App Store images in `assets/screenshots/`: `1-cover.png` (Shippo for Swell), `2-how-it-works.png` (From checkout rate to tracking number), `3-on-the-order.png` (Buy the label, get tracking in Swell) and `4-checkout-rates.png` (Live rates at checkout, on your terms).
 
 ## License
 

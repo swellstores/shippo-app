@@ -21,28 +21,28 @@
 	],
 	"images": [
 		{
-			"id": "setup",
-			"title": "Connected in a few minutes",
-			"description": "Paste your Shippo API token and add the address your parcels ship from.",
-			"image_src": "assets/screenshots/1-settings.png"
+			"id": "cover",
+			"title": "Shippo for Swell",
+			"description": "Live carrier rates at checkout. Buy the label in Shippo, and the order is fulfilled with its tracking number.",
+			"image_src": "assets/screenshots/1-cover.png"
+		},
+		{
+			"id": "how-it-works",
+			"title": "From checkout rate to tracking number",
+			"description": "Shoppers pick a live rate, the order goes to Shippo, and the label you buy there fulfills the order in Swell.",
+			"image_src": "assets/screenshots/2-how-it-works.png"
+		},
+		{
+			"id": "on-the-order",
+			"title": "Buy the label, get tracking in Swell",
+			"description": "Once you buy the label, the order shows the carrier, service and tracking number, with a link to the label.",
+			"image_src": "assets/screenshots/3-on-the-order.png"
 		},
 		{
 			"id": "checkout-rates",
-			"title": "Live carrier rates at checkout",
-			"description": "Turn on Shippo in Settings → Shipping, and customers choose from the services of your Shippo carriers.",
-			"image_src": "assets/screenshots/2-shipping.png"
-		},
-		{
-			"id": "orders",
-			"title": "Every order, ready for a label",
-			"description": "Paid orders go to Shippo with the address, items, weight and the service the customer chose, and the order list shows their Shippo status.",
-			"image_src": "assets/screenshots/3-orders.png"
-		},
-		{
-			"id": "fulfilled",
-			"title": "Label bought, order fulfilled",
-			"description": "Buy the label in Shippo, and the order gets the carrier, tracking number and a link to the label.",
-			"image_src": "assets/screenshots/4-order.png"
+			"title": "Live rates at checkout, on your terms",
+			"description": "Turn on live Shippo rates at checkout, and add your own markup, handling fee or both to every rate.",
+			"image_src": "assets/screenshots/4-checkout-rates.png"
 		}
 	]
 }
